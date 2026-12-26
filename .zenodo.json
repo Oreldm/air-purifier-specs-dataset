@@ -1,0 +1,35 @@
+{
+  "title": "Air Purifier & Home Water Filtration Verified Specifications Dataset (56 Models, 2026) — AirPurifier-Review.com",
+  "upload_type": "dataset",
+  "description": "Open, verified specification dataset covering 30 residential/commercial HEPA air purifiers and 26 home water filtration systems (tankless RO, 5-stage tank RO, countertop RO, under-sink carbon, pitchers, and gravity vessels). Includes deterministic 0-100 Spec Scores, AHAM Smoke CADR (CFM), 4.8 ACH room coverage, noise floors (dB), wattage, NSF/ANSI 42/53/58/401/PFAS certifications, pure-to-drain ratios, and 5-year replacement filter Total Cost of Ownership (TCO). Maintained by AirPurifier-Review.com (https://airpurifier-review.com/).",
+  "creators": [
+    {
+      "name": "Damari, Orel",
+      "affiliation": "AirPurifier-Review.com"
+    }
+  ],
+  "keywords": [
+    "air purifiers",
+    "HEPA",
+    "CADR",
+    "water filtration",
+    "reverse osmosis",
+    "NSF ANSI 58",
+    "PFAS",
+    "indoor air quality",
+    "TCO"
+  ],
+  "license": "cc-by-4.0",
+  "related_identifiers": [
+    {
+      "identifier": "https://airpurifier-review.com/",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://airpurifier-review.com/methodology/spec-score/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

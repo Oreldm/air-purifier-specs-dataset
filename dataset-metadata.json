@@ -1,0 +1,18 @@
+{
+  "title": "Air Purifier & Water Filter Verified Specs (56 Models, 2026)",
+  "id": "oreldm/air-purifier-and-water-filter-specs-2026",
+  "licenses": [
+    {
+      "name": "CC-BY-SA-4.0"
+    }
+  ],
+  "subtitle": "AHAM CADR, 4.8 ACH coverage, NSF/ANSI 42/53/58/401/PFAS standards, noise dB, and 5-year filter TCO",
+  "description": "Clean tabular CSV & JSON dataset of 56 flagship air purifiers (30) and home water filtration systems (26) published by [AirPurifier-Review.com](https://airpurifier-review.com/).\n\n- **Interactive Room CADR Calculator:** https://airpurifier-review.com/cadr-calculator/\n- **5-Year Filter & Electricity TCO Calculator:** https://airpurifier-review.com/tco-calculator/\n- **Water Contaminant & NSF Matcher:** https://airpurifier-review.com/water-finder/\n- **Deterministic 0–100 Spec Score Methodology:** https://airpurifier-review.com/methodology/spec-score/\n",
+  "keywords": [
+    "environment",
+    "consumer products",
+    "tabular",
+    "health",
+    "energy"
+  ]
+}
