@@ -41,13 +41,13 @@ Open, reproducible engineering dataset of **46 flagship residential and commerci
 | [Airthings View Plus (Radon, PM2.5, CO2, VOC)](https://airpurifier-review.com/models/airthings-view-plus/) | Airthings | **99/100** | 0 CFM | 0 sq ft | 0–0 dB | 0 USD/yr |
 | [AirGradient ONE (I-9PSL) Open-Source IAQ Monitor](https://airpurifier-review.com/models/airgradient-one-i9psl/) | AirGradient | **98/100** | 0 CFM | 0 sq ft | 0–0 dB | 0 USD/yr |
 | [Midea Cube 50 Pint Smart Dehumidifier](https://airpurifier-review.com/models/midea-cube-50-pint-dehumidifier/) | Midea | **90/100** | 0 CFM | 4500 sq ft | 42–49 dB | 0 USD/yr |
+| [Hisense 50 Pint Smart Pump Dehumidifier](https://airpurifier-review.com/models/hisense-50-pint-pump/) | Hisense | **89/100** | 0 CFM | 4500 sq ft | 46–51 dB | 0 USD/yr |
+| [GE 50 Pint Smart Dehumidifier With Pump](https://airpurifier-review.com/models/ge-50-pint-smart-pump/) | GE | **89/100** | 0 CFM | 4500 sq ft | 46–52 dB | 0 USD/yr |
 | [hOmeLabs 50 Pint ENERGY STAR Dehumidifier](https://airpurifier-review.com/models/homelabs-50-pint-dehumidifier/) | hOmeLabs | **88/100** | 0 CFM | 4500 sq ft | 48–52 dB | 0 USD/yr |
 | [AEOCKY Large Room H13 HEPA Air Purifier](https://airpurifier-review.com/models/aeocky-large-room-hepa/) | AEOCKY | **87/100** | 340 CFM | 525 sq ft | 22–52 dB | 48 USD/yr |
+| [Smart Air Blast Mini MkII](https://airpurifier-review.com/models/smart-air-blast-mini/) | Smart Air | **87/100** | 435 CFM | 674 sq ft | 28–49 dB | 85 USD/yr |
+| [Qingping Air Monitor Lite (HomeKit)](https://airpurifier-review.com/models/qingping-air-monitor-lite/) | Qingping | **87/100** | 0 CFM | 0 sq ft | 0–0 dB | 0 USD/yr |
 | [Levoit Core 600S](https://airpurifier-review.com/models/levoit-core-600s/) | Levoit | **86/100** | 410 CFM | 635 sq ft | 26–55 dB | 69 USD/yr |
-| [Coway Airmega ProX](https://airpurifier-review.com/models/coway-airmega-prox/) | Coway | **85/100** | 568 CFM | 880 sq ft | 23–46 dB | 175 USD/yr |
-| [IQAir Atem X](https://airpurifier-review.com/models/iqair-atem-x/) | IQAir | **84/100** | 450 CFM | 695 sq ft | 22–55 dB | 165 USD/yr |
-| [Blueair Blue Pure 211i Max](https://airpurifier-review.com/models/blueair-blue-pure-211i-max/) | Blueair | **83/100** | 410 CFM | 635 sq ft | 23–53 dB | 85 USD/yr |
-| [Alen BreatheSmart 75i](https://airpurifier-review.com/models/alen-breathesmart-75i/) | Alen | **83/100** | 350 CFM | 540 sq ft | 25–49 dB | 119 USD/yr |
 
 ## Quick Python Usage
 
