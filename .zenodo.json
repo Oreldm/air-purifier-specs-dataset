@@ -1,7 +1,7 @@
 {
-  "title": "Air Purifier & Home Water Filtration Verified Specifications Dataset (56 Models, 2026) — AirPurifier-Review.com",
+  "title": "True HEPA Air Purifier Verified Specifications Dataset (46 Models, 2026) — AirPurifier-Review.com",
   "upload_type": "dataset",
-  "description": "Open, verified specification dataset covering 30 residential/commercial HEPA air purifiers and 26 home water filtration systems (tankless RO, 5-stage tank RO, countertop RO, under-sink carbon, pitchers, and gravity vessels). Includes deterministic 0-100 Spec Scores, AHAM Smoke CADR (CFM), 4.8 ACH room coverage, noise floors (dB), wattage, NSF/ANSI 42/53/58/401/PFAS certifications, pure-to-drain ratios, and 5-year replacement filter Total Cost of Ownership (TCO). Maintained by AirPurifier-Review.com (https://airpurifier-review.com/).",
+  "description": "Open, verified specification dataset covering 46 residential and commercial HEPA air purifiers from Coway, Levoit, Blueair, Winix, Dyson, IQAir, Alen, Austin Air, Honeywell, Shark, Rabbit Air, Mila, Medify Air, Dreame, AEOCKY, Cobectal, and HEAPETS. Includes deterministic 0-100 Spec Scores, AHAM Smoke CADR (CFM), 4.8 ACH room area, HEPA grade, activated carbon weight, noise floor (dB), wattage, CADR/W, and 5-year replacement filter Total Cost of Ownership (TCO). Maintained by AirPurifier-Review.com (https://airpurifier-review.com/).",
   "creators": [
     {
       "name": "Damari, Orel",
@@ -11,12 +11,12 @@
   "keywords": [
     "air purifiers",
     "HEPA",
+    "H13",
+    "H14",
     "CADR",
-    "water filtration",
-    "reverse osmosis",
-    "NSF ANSI 58",
-    "PFAS",
+    "AHAM",
     "indoor air quality",
+    "activated carbon",
     "TCO"
   ],
   "license": "cc-by-4.0",
