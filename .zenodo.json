@@ -1,7 +1,7 @@
 {
-  "title": "True HEPA Air Purifier Verified Specifications Dataset (46 Models, 2026) — AirPurifier-Review.com",
+  "title": "Indoor Air Quality & True HEPA Air Purifier Verified Specifications Dataset (58 Devices, 2026) — AirPurifier-Review.com",
   "upload_type": "dataset",
-  "description": "Open, verified specification dataset covering 46 residential and commercial HEPA air purifiers from Coway, Levoit, Blueair, Winix, Dyson, IQAir, Alen, Austin Air, Honeywell, Shark, Rabbit Air, Mila, Medify Air, Dreame, AEOCKY, Cobectal, and HEAPETS. Includes deterministic 0-100 Spec Scores, AHAM Smoke CADR (CFM), 4.8 ACH room area, HEPA grade, activated carbon weight, noise floor (dB), wattage, CADR/W, and 5-year replacement filter Total Cost of Ownership (TCO). Maintained by AirPurifier-Review.com (https://airpurifier-review.com/).",
+  "description": "Open, verified specification dataset covering 58 indoor air quality devices (48 True HEPA/H14/UltraHEPA air purifiers, 6 ENERGY STAR humidifiers & dehumidifiers, and 4 PM2.5/CO2/Radon IAQ monitors) across 23 brands including Coway, Levoit, Blueair, Winix, AirDoctor, Dyson, IQAir, Alen, Austin Air, Honeywell, Shark, Rabbit Air, Airthings, AirGradient, Midea, Frigidaire, Carepod, Mila, Medify Air, Dreame, AEOCKY, Cobectal, and HEAPETS. Includes deterministic 0-100 Spec Scores, Smoke CADR (CFM), 4.8 ACH room area, HEPA grade, activated carbon weight, noise floor (dB), wattage, and 5-year replacement filter TCO. Maintained by AirPurifier-Review.com (https://airpurifier-review.com/).",
   "creators": [
     {
       "name": "Damari, Orel",
@@ -16,7 +16,9 @@
     "CADR",
     "AHAM",
     "indoor air quality",
-    "activated carbon",
+    "radon",
+    "humidifiers",
+    "dehumidifiers",
     "TCO"
   ],
   "license": "cc-by-4.0",
