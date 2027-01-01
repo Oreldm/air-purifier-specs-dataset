@@ -1,13 +1,13 @@
 {
-  "title": "True HEPA Air Purifier & IAQ Verified Specs (186 Devices, 2026)",
+  "title": "True HEPA Air Purifier & IAQ Verified Specs (215 Devices, 2027)",
   "id": "oreldm/true-hepa-air-purifier-specs-46-models-2026",
   "licenses": [
     {
       "name": "CC-BY-SA-4.0"
     }
   ],
-  "subtitle": "Smoke CADR, 4.8 ACH room coverage, H13/H14 HEPA, carbon mass, noise dB, 5-yr filter TCO + Humidifiers & Radon/CO2 IAQ Monitors",
-  "description": "Clean tabular CSV & JSON dataset of 186 flagship indoor air quality devices (48 True HEPA/UltraHEPA/H14 air purifiers, 6 humidifiers/dehumidifiers, 4 PM2.5/CO2/Radon monitors) published by [AirPurifier-Review.com](https://airpurifier-review.com/).\n\n- **Room CADR & 4.8 ACH Sizing Calculator:** https://airpurifier-review.com/cadr-calculator/\n- **Exact-Fit Replacement HEPA Filter Finder:** https://airpurifier-review.com/filter-finder/\n- **5-Year Replacement HEPA Filter & Electricity TCO Calculator:** https://airpurifier-review.com/tco-calculator/\n- **Air Contaminant & Feature Matcher (Smoke, Pets, VOCs, Nursery):** https://airpurifier-review.com/purifier-finder/\n- **Deterministic 0–100 Spec Score Methodology:** https://airpurifier-review.com/methodology/spec-score/\n",
+  "subtitle": "Verified 2027 specs for 215 pure IAQ devices across 68 brands: Smoke CADR, 4.8 ACH, dB, Watts & 5-yr Filter TCO",
+  "description": "Clean tabular CSV & JSON dataset of 215 verified indoor air quality devices (158 True HEPA/UltraHEPA/H14 air purifiers, 40 humidifiers/dehumidifiers, 17 PM2.5/CO2/Radon monitors) across 68 brands published by [AirPurifier-Review.com](https://airpurifier-review.com/).\n\n- **Best Air Purifiers (2027) Ranked:** https://airpurifier-review.com/guides/best-air-purifiers/\n- **Room CADR & Multi-Room B2B Sizing Calculator:** https://airpurifier-review.com/cadr-calculator/\n- **Exact-Fit Replacement HEPA Filter Finder & .ics Reminder:** https://airpurifier-review.com/filter-finder/\n- **5-Year Replacement HEPA Filter & Electricity TCO Calculator:** https://airpurifier-review.com/tco-calculator/\n- **Air Contaminant & Feature Matcher (Smoke, Pets, VOCs, Nursery):** https://airpurifier-review.com/purifier-finder/\n- **Deterministic 0–100 Spec Score Methodology:** https://airpurifier-review.com/methodology/spec-score/\n",
   "keywords": [
     "environment",
     "consumer products",
