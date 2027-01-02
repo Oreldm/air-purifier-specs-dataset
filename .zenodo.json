@@ -1,7 +1,7 @@
 {
-  "title": "Indoor Air Quality & True HEPA Air Purifier Verified Specifications Dataset (215 Devices, 2027) — AirPurifier-Review.com",
+  "title": "Indoor Air Quality & True HEPA Air Purifier Verified Specifications Dataset (354 Devices, 2027) — AirPurifier-Review.com",
   "upload_type": "dataset",
-  "description": "Open, verified specification dataset covering 215 pure Indoor Air Quality (IAQ) devices (158 True HEPA/H14/UltraHEPA/HEPASilent air purifiers, 40 ENERGY STAR humidifiers & dehumidifiers, and 17 PM2.5/CO2/Radon IAQ monitors) across 68 brands including Coway, Levoit, Blueair, Winix, AirDoctor, Dyson, IQAir, Alen, Austin Air, Honeywell, Shark, Rabbit Air, SwitchBot, Airthings, AirGradient, and air-Q. Includes deterministic 0-100 Spec Scores, Smoke CADR (CFM), 4.8 ACH room area, HEPA grade, activated carbon weight, noise floor (dB), wattage, and 5-year replacement filter TCO. Maintained by AirPurifier-Review.com (https://airpurifier-review.com/).",
+  "description": "Open, verified specification dataset covering 354 pure Indoor Air Quality (IAQ) devices (253 True HEPA/H14/UltraHEPA/HEPASilent air purifiers, 69 ENERGY STAR humidifiers & dehumidifiers, and 32 PM2.5/CO2/Radon IAQ monitors) across 78 brands including Coway, Levoit, Blueair, Winix, AirDoctor, Dyson, IQAir, Alen, Austin Air, Honeywell, Shark, Rabbit Air, SwitchBot, Airthings, AirGradient, and air-Q. Includes deterministic 0-100 Spec Scores, Smoke CADR (CFM), 4.8 ACH room area, HEPA grade, activated carbon weight, noise floor (dB), wattage, and 5-year replacement filter TCO. Maintained by AirPurifier-Review.com (https://airpurifier-review.com/).",
   "creators": [
     {
       "name": "Damari, Orel",
